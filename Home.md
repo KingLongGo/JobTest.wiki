@@ -37,13 +37,19 @@ ___粗斜体___
 这是一个链接[点击](https://www.baidu.com)
 
 <https://www.baidu.com>
+***
+# 图片
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png)
+
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png "RUNOOB")
+***
 
 # 表格
 
 | 表头   | 表头   |
 | ------ | ------ |
 | 单元格 | 单元格 |
-
+***
 # 高级技巧
 
 使用<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Del</kbd>关闭电脑
