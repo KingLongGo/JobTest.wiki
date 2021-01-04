@@ -51,3 +51,12 @@ ___粗斜体___
 # 高级技巧
 
 使用<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Del</kbd>关闭电脑
+***
+# 代码
+`System.out.println("Hello World");`
+```java
+List<String> list = new ArrayList<>();
+list.add("1");
+list.add("2");
+list.add("3");
+```
